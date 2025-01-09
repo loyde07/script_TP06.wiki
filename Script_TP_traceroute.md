@@ -1,6 +1,9 @@
 ## Liens vers le script : 
 
+https://github.com/loyde07/script_TP06/blob/main/trace1.py
+
 ## Vidéo de démonstration : 
+
 
 ## Usage de l'IA générative : 
 
